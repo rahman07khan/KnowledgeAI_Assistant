@@ -1,0 +1,51 @@
+
+# Virtual environments
+venv/
+.venv/
+env/
+ragv2_env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Local storage
+uploads/
+temp/
+tmp/
+qdrant_storage/
+*.sqlite3
+*.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db

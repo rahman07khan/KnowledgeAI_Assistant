@@ -1,0 +1,12 @@
+.stApp {background:#f5f7fc; color:#17203d;}
+[data-testid="stSidebar"] {background:#151b42;}
+[data-testid="stSidebar"] h2,[data-testid="stSidebar"] p,[data-testid="stSidebar"] label {color:#f1f3ff;}
+[data-testid="stSidebar"] button {background:#222b54;border:1px solid #35406b;color:white;text-align:left;}
+[data-testid="stSidebar"] button[kind="primary"] {background:#4f46e5;}
+[data-testid="stSidebar"] button p {color:white;}
+[data-testid="stHeader"] {background:transparent;}
+.block-container {padding-top:2rem;max-width:1280px;}
+[data-testid="stVerticalBlockBorderWrapper"] {background:white;border-radius:14px;}
+[data-testid="stChatMessage"] {background:white;border:1px solid #e4e8f2;border-radius:14px;padding:1rem;}
+.stButton button,.stFormSubmitButton button {border-radius:9px;}
+[data-testid="stMetric"] {background:white;border:1px solid #e4e8f2;border-radius:12px;padding:16px;}
